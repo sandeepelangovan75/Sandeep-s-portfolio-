@@ -1,0 +1,33 @@
+/* THE WORLD OF SANDEEP — Luxury Architectural Palette
+ * Royal Gold: #C99A36
+ * Cherry Red: #781D2D
+ * Ivory: #F0E5D0
+ * Deep Black: #211C1B
+ */
+
+:root {
+  --color-gold: #c99a36;
+  --color-gold-bright: #e0b758;
+  --color-gold-dim: rgba(201, 154, 54, 0.28);
+  --color-cherry: #781d2d;
+  --color-cherry-bright: #a6283e;
+  --color-cherry-glow: rgba(166, 40, 62, 0.35);
+  --color-ivory: #f0e5d0;
+  --color-ivory-muted: #bfb29a;
+  --color-black: #211c1b;
+  --color-obsidian: #141110;
+  --color-surface: rgba(24, 20, 19, 0.92);
+  --color-surface-solid: #1b1716;
+  --color-border: rgba(201, 154, 54, 0.28);
+  --color-border-subtle: rgba(240, 229, 208, 0.12);
+
+  --color-background: #141110;
+  --color-text: #f0e5d0;
+  --color-muted: #b5a790;
+  --color-accent: #c99a36;
+  --color-accent-contrast: #141110;
+  --color-success: #4ade80;
+  --color-warning: #e0b758;
+  --color-error: #f87171;
+  color-scheme: dark;
+}

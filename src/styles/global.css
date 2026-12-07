@@ -1,0 +1,61 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@import "./tokens.css";
+@import "./themes.css";
+@import "./typography.css";
+@import "./animations.css";
+
+@layer base {
+  html,
+  body,
+  #root {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    background-color: var(--color-background);
+    color: var(--color-text);
+    font-family: var(--font-body);
+  }
+
+  ::selection {
+    background-color: var(--color-gold);
+    color: var(--color-obsidian);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-gold);
+    outline-offset: 2px;
+  }
+}
+
+/* Custom sleek scrollbar for interior inspection panels */
+.luxury-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.luxury-scroll::-webkit-scrollbar-track {
+  background: rgba(20, 17, 16, 0.6);
+}
+
+.luxury-scroll::-webkit-scrollbar-thumb {
+  background: rgba(201, 154, 54, 0.35);
+  border-radius: 999px;
+}
+
+.luxury-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(201, 154, 54, 0.65);
+}
+
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #141110 !important;
+    height: auto !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+}
